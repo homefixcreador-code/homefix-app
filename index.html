@@ -6,6 +6,9 @@
   <meta name="theme-color" content="#FFD400">
   <title>HomeFix App | Impulsa el crecimiento digital</title>
   <meta name="description" content="Proyecto colombiano de servicios profesionales a domicilio en desarrollo. Conoce HomeFix y realiza un aporte voluntario.">
+  <link rel="icon" type="image/png" href="IMG_3111.PNG">
+  <meta property="og:image" content="IMG_3110.PNG">
+  <meta property="og:image:alt" content="Logo de HomeFix App">
   <style>
     :root {
       --yellow: #FFD400;
@@ -41,6 +44,7 @@
     }
     .brand { font-size: 22px; font-weight: 800; letter-spacing: -0.5px; }
     .brand span { color: var(--black); }
+    .brand img { height: 70px; width: auto; display: block; }
     .nav-link {
       color: var(--black);
       text-decoration: none;
@@ -151,7 +155,9 @@
 <body>
   <header>
     <nav>
-      <div class="brand">Home<span>Fix</span></div>
+      <div class="brand" aria-label="HomeFix">
+        <img src="IMG_3110.PNG" alt="HomeFix App">
+      </div>
       <a class="nav-link" href="#proyecto">Conoce el proyecto</a>
     </nav>
     <div class="hero">
